@@ -9,9 +9,7 @@ Microsoft Designer is an image creator tool that helps you to create and design 
 
 4. From the options, pick **Images**. The **Create images** page will open in a new tab.
 
-5. In the **Description **field, type a short description of the image you want to generate.
-
-For example, ‘_a woman working on a laptop in a minimalist home office with a plant, a poster of a wiener dog, and a coffee mug_’.
+5. In the **Description** field, type a short description of the image you want to generate. For example, ‘_a woman working on a laptop in a minimalist home office with a plant, a poster of a wiener dog, and a coffee mug_’.
 
 6. Click **Size** and choose the image size as required.
 
